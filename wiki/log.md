@@ -2,6 +2,10 @@
 
 Chronological record of all operations.
 
+## [2026-11-28] ingest | Dex Horthy's software-factory talk
+
+Ingested the AI Engineer transcript as [[12-rules-software-factory-doesnt-ship-slop-dex-horthy-2026-11-28|12 Rules for a Software Factory That Doesn't Ship Slop]], created [[dex-horthy]], and ingested the accompanying [[anti-slop-manifesto-slopmanifesto-com-2026-11-28|No AI Slop manifesto]]. Updated [[agentic-software-factory]] and [[index]]. The talk's benchmark and study claims are reported, not independently verified.
+
 ## [2026-10-26] ingest | Jev model and model routing
 
 Processed the local `hermes-jev-skills` repository and Hermes Jev model-routing documentation.

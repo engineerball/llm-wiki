@@ -20,6 +20,9 @@ Master catalog of all wiki pages. Updated on every ingest.
 
 ### AI & Software Engineering
 
+- [[12-rules-software-factory-doesnt-ship-slop-dex-horthy-2026-11-28|12 Rules for a Software Factory That Doesn't Ship Slop]] — Dex Horthy on planning for rework, feedback, human review, and a unified forge
+- [[anti-slop-manifesto-slopmanifesto-com-2026-11-28|No AI Slop: A Manifesto]] — Outcomes, human judgment, and responsibility for agent-assisted work
+
 - [[software-engineering-tipping-point-bender-gcp-2026|Software Engineering at the Tipping Point (Google I/O 2026)]] — Adam Bender: AI increases code 10-100x; software ecology, shared fate, four architectural pillars, Architecture Diagram Test
 - [[software-engineering-kab-harness-engineering-10x-technical-debt-odds-team-2026|Software Engineering กับ Harness Engineering: 10x หรือ Technical Debt (ODDS Team)]] — Thai synthesis of Bender + Harness Engineering; release cadence bottlenecks, Harness Decay examples
 - [[ai-coding-agents-software-engineering-andrew-ng-aidev26|AI Coding Agents & Software Engineering (AI Dev 26)]] — Andrew Ng: software = building blocks; bottleneck shifts to product/design/legal; generalist era
@@ -147,6 +150,7 @@ Master catalog of all wiki pages. Updated on every ingest.
 
 ### People
 
+- [[dex-horthy|Dex Horthy]] — AI Engineer speaker on software-factory quality, expected rework, and the unified forge
 - [[adam-bender|Adam Bender]] — Google engineer; software ecology framework; AI 10x moment thesis
 - [[andrej-karpathy|Andrej Karpathy]] — AI researcher; former OpenAI Director of AI, former Tesla AI Director; LLM-Wiki pattern originator
 - [[animesh-kumar|Animesh Kumar]] — Data strategist; author of the Semantic Movement and Reliable Semantic Stack frameworks

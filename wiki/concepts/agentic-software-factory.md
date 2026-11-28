@@ -3,7 +3,9 @@ title: "Agentic Software Factory"
 aliases: ["Dark Software Factory"]
 tags: [concept, software-engineering, agentic-ai, harness-engineering, enterprise-ai]
 date: 2026-07-26
-sources: ["sources/agentic-software-factory-bcg-platinion-2026.md"]
+sources:
+  - sources/agentic-software-factory-bcg-platinion-2026.md
+  - raw/articles/12-rules-software-factory-doesnt-ship-slop-dex-horthy-2026-11-28.md
 ---
 
 # Agentic Software Factory
@@ -86,6 +88,11 @@ A factory only works if the underlying repositories, tests, and operating enviro
 
 The concept is optimistic about autonomy but conservative about control. It is **not** "let the agents code freely." It is closer to: let agents move fast inside a deliberately engineered system of constraints, evidence, and accountability.
 
-## Source
+## An incremental alternative
+
+[[dex-horthy|Dex Horthy]] starts from a familiar delivery pipeline and replaces implementation with agent work before automating more of the surrounding process. His **forward pressure** starts work; **back pressure** uses verification and review to improve or reject what comes out. This is a different adoption path from BCG Platinion's operating-model redesign, not a disagreement about the need for controls. Horthy adds two practical questions: how much planning is worth the expected cost of changing the decision, and can people and agents find the rationale near the code?
+
+## Sources
 
 - [[agentic-software-factory-bcg-platinion-2026|The Agentic Software Factory (BCG Platinion, 2026)]]
+- [[12-rules-software-factory-doesnt-ship-slop-dex-horthy-2026-11-28|12 Rules for a Software Factory That Doesn't Ship Slop]]
