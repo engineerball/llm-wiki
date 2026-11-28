@@ -2,6 +2,10 @@
 
 Chronological record of all operations.
 
+## [2026-11-28] ingest | Dex Horthy's software-factory talk
+
+Ingested the AI Engineer transcript as [[12-rules-software-factory-doesnt-ship-slop-dex-horthy-2026-11-28|12 Rules for a Software Factory That Doesn't Ship Slop]], created [[dex-horthy]], and ingested the accompanying [[anti-slop-manifesto-slopmanifesto-com-2026-11-28|No AI Slop manifesto]]. Updated [[agentic-software-factory]] and [[index]]. The talk's benchmark and study claims are reported, not independently verified.
+
 ## [2026-11-28] ingest | Decision-model research
 
 Created [[decision-models|Decision Models]] and source summaries for [[decision-theory-sep-2026-11-28|decision theory]], [[decision-model-and-notation-1-5-omg-2026-11-28|DMN 1.5]], [[decision-model-wikipedia-2026-11-28|Wikipedia's decision-model overview]], [[documenting-architecture-decisions-nygard-2026-11-28|architecture decision records]], and [[decision-models-explained-samanvya-tripathi-2026-11-28|specialized classifiers]]. Updated [[model-routing]] and [[index]]. The sources distinguish formal choice, repeatable decision logic, decision records, and classifier outputs.
