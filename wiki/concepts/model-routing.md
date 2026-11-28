@@ -2,7 +2,9 @@
 title: "Model Routing with Jev"
 tags: [concept, model-routing, jev, agent-engineering, inference-routing]
 date: 2026-10-26
-sources: ["sources/jev-model-routing-2026-10-26.md"]
+sources:
+  - sources/jev-model-routing-2026-10-26.md
+  - raw/articles/decision-models-explained-samanvya-tripathi-2026-11-28.md
 ---
 
 # Model Routing with Jev
@@ -36,6 +38,8 @@ A route selection does not prove that the selected model will answer correctly.
 A configured price is not an invoice.
 A plugin installation does not prove that an already-running process loaded the new bytes.
 These claims require runtime, billing, or provenance evidence respectively.
+
+In the [[decision-models-explained-samanvya-tripathi-2026-11-28|specialized classifier sense of “decision model”]], Jev supplies bounded judgments; the routing policy chooses the action. Evaluate the whole policy on representative traffic, including whether escalation actually improves outcomes on the hard cases. See [[decision-models|Decision Models]] for how a learned classifier differs from a model of the choice itself.
 
 ## Related pages
 

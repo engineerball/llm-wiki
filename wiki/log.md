@@ -2,6 +2,10 @@
 
 Chronological record of all operations.
 
+## [2026-11-28] ingest | Decision-model research
+
+Created [[decision-models|Decision Models]] and source summaries for [[decision-theory-sep-2026-11-28|decision theory]], [[decision-model-and-notation-1-5-omg-2026-11-28|DMN 1.5]], [[decision-model-wikipedia-2026-11-28|Wikipedia's decision-model overview]], [[documenting-architecture-decisions-nygard-2026-11-28|architecture decision records]], and [[decision-models-explained-samanvya-tripathi-2026-11-28|specialized classifiers]]. Updated [[model-routing]] and [[index]]. The sources distinguish formal choice, repeatable decision logic, decision records, and classifier outputs.
+
 ## [2026-10-26] ingest | Jev model and model routing
 
 Processed the local `hermes-jev-skills` repository and Hermes Jev model-routing documentation.

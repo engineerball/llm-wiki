@@ -18,6 +18,14 @@ Master catalog of all wiki pages. Updated on every ingest.
 - [[analytics-engineer-vs-data-analyst-vs-data-engineer-dbt-labs-2025|Analytics engineer vs data analyst vs data engineer]] - Organizational explanation of why the role emerged and how it differs from adjacent jobs
 - [[how-to-build-a-data-team-coalesce-2025|How to Build a Data Team]] - Team-design perspective: when to hire analytics engineers, what they should own, and how the role scales with maturity
 
+### Decision Modeling
+
+- [[decision-theory-sep-2026-11-28|Decision Theory (Stanford Encyclopedia of Philosophy)]] — Normative choices under uncertainty and expected utility
+- [[decision-model-and-notation-1-5-omg-2026-11-28|Decision Model and Notation 1.5 (OMG)]] — Standard for requirements and logic of repeatable decisions
+- [[decision-model-wikipedia-2026-11-28|Decision model (Wikipedia)]] — Starting point on action rules and iterative decision analysis
+- [[documenting-architecture-decisions-nygard-2026-11-28|Documenting Architecture Decisions]] — Lightweight records for significant architecture choices
+- [[decision-models-explained-samanvya-tripathi-2026-11-28|Decision Models, Explained From the Jev Hype Down]] — Bounded LLM classification, calibration, and routing limitations
+
 ### AI & Software Engineering
 
 - [[software-engineering-tipping-point-bender-gcp-2026|Software Engineering at the Tipping Point (Google I/O 2026)]] — Adam Bender: AI increases code 10-100x; software ecology, shared fate, four architectural pillars, Architecture Diagram Test
@@ -236,6 +244,8 @@ Master catalog of all wiki pages. Updated on every ingest.
 - [[nist-ai-risk-management-framework|NIST AI Risk Management Framework]] — Voluntary trustworthy-AI risk-management framework and Generative AI Profile
 
 ### Agentic AI & Harness Engineering
+
+- [[decision-models|Decision Models]] — Decision analysis, repeatable rules, architecture records, and the distinct LLM-classifier sense
 
 - [[model-routing|Model Routing with Jev]] — Tiered, specialty-aware LLM selection with conservative thresholds, shadow validation, privacy boundaries, and fail-open behavior
 - [[google-cloud-agent-gateway|Google Cloud Agent Gateway]] — GCP's managed proprietary agent gateway (Gemini Enterprise Agent Platform); contrast with open-source [[agentgateway|Agent Gateway]]
