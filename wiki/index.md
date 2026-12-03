@@ -92,6 +92,7 @@ Master catalog of all wiki pages. Updated on every ingest.
 ### Semantic Layers & Data Architecture
 
 - [[forward-deployed-engineer|Forward Deployed Engineer]] - Customer-embedded engineer who makes complex products work in real enterprise environments and feeds lessons back into the core product
+- [[what-the-f-is-a-semantic-layer-vu-trinh-2026-11-19|What the f*** is a semantic layer?]] — [[vu-trinh|Vu Trinh]] on declaration vs. consumption, data modeling as the foundation, and a SQL gate for AI agents
 - [[the-semantic-movement-modern-data-101-2026-05-05|The Semantic Layer Movement: Rise & Current State]] — Semantic layer history, semantic mistrust risk, Reliable Semantic Stack framework
 - [[rise-of-semantic-layer-airbyte-2026-05-05|The Rise of the Semantic Layer: Metrics on the Fly]] — Semantic layers for AI; headless BI, Graph-RAG, real-time streaming, key tools
 - [[databricks-semantic-layer-architecture|Databricks: Semantic Layer Architecture]] — 5-era history, AI agent grounding/execution pattern, core-edge architecture
@@ -174,6 +175,7 @@ Master catalog of all wiki pages. Updated on every ingest.
 - [[geoffrey-huntley|Geoffrey Huntley]] — Australian software engineer; creator of the Ralph Wiggum Technique for agentic coding loops
 - [[hadar-cohen|Hadar Cohen]] — Red Hat author; two-tower recommender on OpenShift AI
 - [[christian-edensor-arbon|Christian Edensor Arbon]] — Data engineering practitioner; simplified Minerva 2.0 architecture; Building a Semantic Layer series
+- [[vu-trinh|Vu Trinh]] — Data engineering writer; frames the semantic layer as a translator built on sound data modeling
 - [[kim-scott|Kim Scott]] — Former Google/Apple exec; creator of the Radical Candor feedback framework
 
 ### Organizations
