@@ -2,7 +2,7 @@
 title: "Semantic Layer"
 tags: [concept, semantic-layer, data-engineering, metrics, bi, ai-integration]
 date: 2026-05-05
-sources: ["sources/semantic-layer-duckdb-tutorial.md", "sources/databricks-semantic-layer-architecture.md", "sources/building-a-semantic-layer-lessons-learned.md"]
+sources: ["sources/semantic-layer-duckdb-tutorial.md", "sources/databricks-semantic-layer-architecture.md", "sources/building-a-semantic-layer-lessons-learned.md", "sources/what-the-f-is-a-semantic-layer-vu-trinh-2026-11-19.md"]
 ---
 
 # Semantic Layer
@@ -25,6 +25,10 @@ A **semantic layer** (also known as a **metrics layer**) is a virtual translatio
 | **Metadata & Governance** | Ownership, descriptions, certification, lineage, row/column-level security — travels with each asset |
 | **Performance & Caching** | Materialization strategies; intelligent routing to most efficient pre-computed result |
 | **Query translator** | Translates business-friendly queries into optimized SQL |
+
+## Vu Trinh: Translation, Not a Replacement for Data Modeling
+
+In [[what-the-f-is-a-semantic-layer-vu-trinh-2026-11-19|What the f*** is a semantic layer?]], [[vu-trinh|Vu Trinh]] frames the layer as a **translator**. In **declaration**, data teams register assets, relationships, and calculations; in **consumption**, users select business-friendly metrics and dimensions, and the layer turns those selections into SQL. Trinh argues that unclear joins, redundant attributes, and conflicting definitions should be resolved in the underlying data model, not in the translation layer. For AI agents, the layer provides both a shortcut and a gate to warehouse SQL: agents use predefined business concepts as context and let the layer generate SQL instead of inferring warehouse logic from scratch.
 
 ## Historical Evolution
 

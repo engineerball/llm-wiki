@@ -2,6 +2,10 @@
 
 Chronological record of all operations.
 
+## [2026-12-03] ingest | Vu Trinh on semantic layers
+
+Ingested the captured Data Engineer Things article as [[what-the-f-is-a-semantic-layer-vu-trinh-2026-11-19|What the f*** is a semantic layer?]] and created [[vu-trinh]]. Updated [[semantic-layer]] and [[index]]. Recorded Trinh's translator framing, declaration and consumption stages, the dependency on sound data modeling, and the role of a semantic layer in generating SQL for AI agents. The capture used the author's free Substack republication because direct Medium fetches were blocked.
+
 ## [2026-11-28] ingest | Dex Horthy's software-factory talk
 
 Ingested the AI Engineer transcript as [[12-rules-software-factory-doesnt-ship-slop-dex-horthy-2026-11-28|12 Rules for a Software Factory That Doesn't Ship Slop]], created [[dex-horthy]], and ingested the accompanying [[anti-slop-manifesto-slopmanifesto-com-2026-11-28|No AI Slop manifesto]]. Updated [[agentic-software-factory]] and [[index]]. The talk's benchmark and study claims are reported, not independently verified.
